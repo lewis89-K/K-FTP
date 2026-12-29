@@ -1,6 +1,3 @@
-```yaml
-name: Build K-FTP EXE
-
 on:
   push:
     branches: [ main, master ]
